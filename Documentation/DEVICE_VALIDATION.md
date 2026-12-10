@@ -1,0 +1,23 @@
+# Physical Apple Watch validation checklist
+
+- [ ] Signed install on iPhone and paired Watch
+- [ ] Permission sheet on both; app behaves with some or all types declined
+- [ ] Heart rate, resting HR, HRV, steps and energy match the Health app for the same days
+- [ ] Steps are not double counted with iPhone and Watch both carried
+- [ ] A real night: stages, in-bed time and hypnogram match Health
+- [ ] Blood oxygen, wrist temperature and ECG appear only where hardware and region support them
+- [ ] Workout: start, live heart rate, pause, resume, end, save; it appears once in Health and Fitness
+- [ ] Workout: discard writes nothing
+- [ ] Workout continues with wrist down and after leaving the app
+- [ ] Workout recovers sensibly from an interruption (another workout app, low power)
+- [ ] Distance and pace outdoors compared with a known route
+- [ ] Breathing haptics feel right
+- [ ] Reminders arrive at set times and respect quiet hours
+- [ ] Complications on a watch face; values hidden by default for real data
+- [ ] iPhone widgets, including on a locked phone
+- [ ] Sync with the Watch out of range, then back
+- [ ] Siri / Shortcuts: summary and breathing
+- [ ] Background delivery updates
+- [ ] Battery drain over a day and during a one-hour workout (Instruments)
+- [ ] Model inference time and memory on the Watch
+- [ ] VoiceOver and largest text size on every screen

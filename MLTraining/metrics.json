@@ -1,0 +1,52 @@
+{
+  "accuracy" : 0.96388888888888891,
+  "majorityClassBaselineAccuracy" : 0.48722222222222222,
+  "model" : "WellnessPattern",
+  "modelBytes" : 122218,
+  "perClass" : [
+    {
+      "f1" : 0.97640449438202248,
+      "falsePositiveRate" : 0.036836403033586131,
+      "label" : "Balanced",
+      "precision" : 0.96234772978959027,
+      "recall" : 0.9908779931584949,
+      "support" : 877
+    },
+    {
+      "f1" : 0.94907407407407407,
+      "falsePositiveRate" : 0.0037998733375554147,
+      "label" : "Under-recovered",
+      "precision" : 0.97156398104265407,
+      "recall" : 0.92760180995475117,
+      "support" : 221
+    },
+    {
+      "f1" : 0.96727272727272728,
+      "falsePositiveRate" : 0.0052493438320209973,
+      "label" : "Short on sleep",
+      "precision" : 0.97080291970802923,
+      "recall" : 0.96376811594202894,
+      "support" : 276
+    },
+    {
+      "f1" : 0.93658536585365848,
+      "falsePositiveRate" : 0.0056568196103079825,
+      "label" : "High training load",
+      "precision" : 0.95522388059701491,
+      "recall" : 0.91866028708133973,
+      "support" : 209
+    },
+    {
+      "f1" : 0.94859813084112143,
+      "falsePositiveRate" : 0.0050536955148452302,
+      "label" : "Low activity",
+      "precision" : 0.96208530805687209,
+      "recall" : 0.93548387096774188,
+      "support" : 217
+    }
+  ],
+  "split" : "participant-separated 140\/30\/30",
+  "testRows" : 1800,
+  "trainingData" : "synthetic",
+  "version" : "1.0.0"
+}
